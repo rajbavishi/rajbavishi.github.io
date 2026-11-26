@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raj Bavishi – Senior Data Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cobalt:#2B3CFF; --yellow:#FFD23F; --coral:#FF6B5E; --mint:#3DDBA5; --lilac:#BFAEFF; --ink:#10121F; --white:#FFFFFF;
+  --page:#F6F4EF; --page-ink:#10121F; --page-muted:#4B5060; --page-line:#D8D4CA;
+  background:var(--cobalt); box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--page:#0C0E18; --page-ink:#F2F2F7; --page-muted:#A4A8BA; --page-line:#2A2E42; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--page:#0C0E18; --page-ink:#F2F2F7; --page-muted:#A4A8BA; --page-line:#2A2E42; color-scheme:dark;}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--page);color:var(--page-ink);font:400 1.0625rem/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.big{font-family:"Bricolage Grotesque","Arial Black",Arial,sans-serif;margin:0;line-height:.95}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+.block{padding:4.5rem 0}
+p{margin:0 0 1rem;max-width:40rem}
+a:focus-visible{outline:4px solid currentColor;outline-offset:4px;border-radius:4px}
+
+/* hero */
+.hero{background:var(--cobalt);color:var(--white);padding:5rem 0 4.5rem}
+.hero h1{font-weight:800;font-size:clamp(3.4rem,15vw,10rem);letter-spacing:-.05em;overflow-wrap:anywhere}
+.tag{display:inline-block;background:var(--yellow);color:var(--ink);font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:800;font-size:clamp(1.3rem,4vw,2.2rem);padding:.35rem 1.1rem;border-radius:999px;margin:1.75rem 0 1.5rem;transform:rotate(-2deg)}
+.hero p{font-size:1.3rem;max-width:34rem}
+
+/* about */
+.about{background:var(--yellow);color:var(--ink)}
+.about .big{font-weight:800;font-size:clamp(2rem,6vw,4rem);letter-spacing:-.03em;line-height:1.02;max-width:52rem;margin-bottom:1.75rem}
+
+/* tools */
+.tools{background:var(--ink);color:var(--white)}
+.tools h2{font-weight:800;font-size:clamp(2.4rem,7vw,4.5rem);letter-spacing:-.04em;margin-bottom:2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{font-weight:500;padding:.5rem 1.05rem;border-radius:999px;color:var(--ink)}
+.c1{background:var(--mint)}.c2{background:var(--coral)}.c3{background:var(--yellow)}.c4{background:var(--lilac)}
+
+/* work */
+.work{background:var(--page)}
+.work h2,.exp h2{font-weight:800;font-size:clamp(2.4rem,7vw,4.5rem);letter-spacing:-.04em;margin-bottom:2rem}
+.group{font-weight:800;font-size:1.6rem;letter-spacing:-.02em;margin:2.5rem 0 1rem}
+.group:first-of-type{margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.card{border-radius:1.5rem;padding:1.5rem;color:var(--ink);display:flex;flex-direction:column;align-items:flex-start;gap:1rem;min-height:9.5rem}
+.card h3{font-weight:800;font-size:1.3rem;line-height:1.1}
+.card .yr{margin-top:auto;background:var(--ink);color:var(--white);font-weight:500;font-size:.85rem;padding:.2rem .75rem;border-radius:999px}
+.k1{background:var(--coral)}.k2{background:var(--mint)}.k3{background:var(--lilac)}
+
+/* experience */
+.exp{background:var(--page);padding-top:0}
+.jobs{list-style:none;margin:0;padding:0}
+.jobs li{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.25rem 0;border-top:2px solid var(--page-ink)}
+.jobs h3{font-weight:800;font-size:1.5rem;line-height:1.1}
+.jobs p{margin:0;color:var(--page-muted);max-width:30rem}
+
+/* contact */
+.contact{background:var(--coral);color:var(--ink)}
+.contact h2{font-weight:800;font-size:clamp(2.6rem,10vw,7rem);letter-spacing:-.05em;margin-bottom:1.5rem}
+.contact a.mail{display:inline-block;font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:800;font-size:clamp(1.3rem,4.5vw,2.4rem);color:var(--ink);overflow-wrap:anywhere}
+.links{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.75rem}
+.btn{background:var(--ink);color:var(--white);text-decoration:none;font-weight:500;padding:.75rem 1.4rem;border-radius:999px}
+.btn:hover{background:var(--cobalt)}
+footer{background:var(--ink);color:#A4A8BA;padding:1.25rem 0;font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Raj Bavishi</h1>
+    <span class="tag">Senior Data Engineer</span>
+    <p>Designing scalable solutions on Snowflake, Databricks and Fabric. Azure data engineer with 15+ years in banking and enterprise data.</p>
+  </div>
+</header>
+
+<section class="block about" id="about">
+  <div class="wrap">
+    <p class="big">15+ years making enterprise data reliable, from ingestion to reporting.</p>
+    <p>I work across the data engineering and data management lifecycle, with hands-on depth in Python, SQL, Databricks, Snowflake and dbt. My background is data warehousing and data delivery for banking and enterprise environments, including large-scale migrations such as Teradata to Databricks.</p>
+    <p>I’ve always worked where data quality, governance and metadata management meet: designing quality controls, validating and testing data, and tracing root causes so data stays reliable, traceable and compliant.</p>
+  </div>
+</section>
+
+<section class="block tools" id="stack">
+  <div class="wrap">
+    <h2>Tools I use</h2>
+    <div class="chips">
+      <span class="chip c1">Microsoft Azure</span><span class="chip c1">Microsoft Fabric</span><span class="chip c1">Azure Databricks</span><span class="chip c1">Snowflake</span><span class="chip c1">Azure Data Factory</span><span class="chip c1">ADLS</span><span class="chip c1">PowerBI</span><span class="chip c1">Azure Synapse</span><span class="chip c1">Teradata</span><span class="chip c1">Informatica</span>
+      <span class="chip c2">Python / PySpark</span><span class="chip c2">SQL &amp; Spark SQL</span><span class="chip c2">Delta Lake</span><span class="chip c2">dbt</span><span class="chip c2">CI/CD</span><span class="chip c2">Azure DevOps</span>
+      <span class="chip c3">Data Engineering</span><span class="chip c3">Data Warehouse</span><span class="chip c3">Data Governance</span><span class="chip c3">Data Quality</span><span class="chip c3">Metadata Management</span><span class="chip c3">Data Migration</span>
+      <span class="chip c4">Generative AI</span><span class="chip c4">Agentic AI</span><span class="chip c4">LLM</span><span class="chip c4">RAG</span><span class="chip c4">Prompt Engineering</span><span class="chip c4">AI monitoring &amp; Observability</span>
+    </div>
+  </div>
+</section>
+
+<section class="block work" id="certifications">
+  <div class="wrap">
+    <h2>Certifications</h2>
+    <h3 class="group">Databricks</h3>
+    <div class="cards">
+      <article class="card k1"><h3>Databricks Certified Data Engineer Professional</h3></article>
+      <article class="card k1"><h3>Databricks Certified Data Engineer Associate</h3></article>
+      <article class="card k1"><h3>Databricks Fundamentals</h3></article>
+    </div>
+    <h3 class="group">Microsoft</h3>
+    <div class="cards">
+      <article class="card k2"><h3>Microsoft Certified: Fabric Analytics Engineer Associate</h3><span class="yr">2026</span></article>
+      <article class="card k2"><h3>Microsoft Certified: Fabric Data Engineer Associate</h3><span class="yr">2026</span></article>
+      <article class="card k3"><h3>Microsoft Certified: Azure Data Engineer Associate</h3></article>
+      <article class="card k3"><h3>Microsoft Certified: Azure Data Scientist Associate</h3></article>
+      <article class="card k3"><h3>Microsoft Certified: Azure Administrator Associate</h3></article>
+      <article class="card k3"><h3>Microsoft Certified: Azure Fundamentals</h3></article>
+    </div>
+  </div>
+</section>
+
+<section class="block exp" id="experience">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <ul class="jobs">
+      <li><h3>Large-scale migrations</h3><p>Teradata to Databricks for banking and enterprise teams, using deep knowledge of Teradata structures, query optimization and data validation.</p></li>
+      <li><h3>Reusable pipelines and frameworks</h3><p>Delivering pipeline and framework components in agile teams, guided by Product Owner and Solution Architect priorities.</p></li>
+      <li><h3>Data quality and governance</h3><p>Designing quality controls, testing and root cause analysis so data is reliable, traceable and compliant.</p></li>
+      <li><h3>Working with teams</h3><p>Partnering with business analysts on new engineering capabilities and supporting engineers in other delivery teams.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s talk data.</h2>
+    <a class="mail" href="mailto:rajbavisi@yahoo.com">rajbavisi@yahoo.com</a>
+    <div class="links">
+      <a class="btn" href="https://www.linkedin.com/in/raj-bavishi-87b8b044/">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© <span id="y">2026</span> Raj Bavishi</div></footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+</body>
+</html>
